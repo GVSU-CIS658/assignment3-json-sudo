@@ -36,6 +36,11 @@ const bases: Ref<BaseBeverageType[]> = ref([
     name: "Coffee",
     color: "#6F4E37",
   },
+  {
+    id: "b4",
+    name: "Oolong Tea",
+    color: "#d19a29",
+  }
 ]);
 
 const creamers: Ref<CreamerType[]> = ref([
@@ -59,6 +64,11 @@ const creamers: Ref<CreamerType[]> = ref([
     name: "Half & Half",
     color: "#FFFACD",
   },
+  {
+    id: "c5",
+    name: "Cocunut Milk",
+    color: "#FAFAF0",
+  }
 ]);
 
 const syrups: Ref<SyrupType[]> = ref([
@@ -82,10 +92,23 @@ const syrups: Ref<SyrupType[]> = ref([
     name: "Hazelnut",
     color: "#6B4423",
   },
+  {
+    id: "s5",
+    name: "Maple",
+    color: "#FFD700",
+  },
+  {
+    id: "s6",
+    name: "Peach",
+    color: "#FFC0CB",
+  },
 ]);
 
 const currentTemp = ref(temps.value[1]);
+const currentBase = ref(bases.value[0]);
+const currentCreamer = ref(creamers.value[0]);
+const currentSyrup = ref(syrups.value[0]);
 
 export type { BaseBeverageType, CreamerType, SyrupType };
 export { temps, bases, creamers, syrups };
-export { currentTemp };
+export { currentTemp, currentBase, currentCreamer, currentSyrup };
