@@ -81,6 +81,7 @@
     height: 30%;
     width: 100%;
     animation: pour-layer 2s 2s forwards;
+    z-index: 1;
 }
 
 .foam {
